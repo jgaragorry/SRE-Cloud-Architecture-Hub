@@ -525,7 +525,6 @@ echo "=== END HEALTH CHECK ==="
 |----------|------|
 | **LinkedIn** | [jgaragorry](https://www.linkedin.com/in/jgaragorry) |
 | **GitHub** | [jgaragorry](https://github.com/jgaragorry/) |
-| **WhatsApp** | [+56 956744034](https://wa.me/56956744034) |
 | **Website** | [geekmonkeytech.com](https://geekmonkeytech.com/) |
 
 ---
